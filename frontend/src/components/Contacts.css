@@ -27,15 +27,23 @@
   letter-spacing: 0.05em;
 }
 
-.contact-item a {
+.contact-link {
   color: #000;
   text-decoration: none;
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
   font-weight: 300;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  border: 1px solid transparent;
+  display: inline-block;
+  margin-top: 0.5rem;
 }
 
-.contact-item a:hover {
-  color: #666;
+.contact-link:hover {
+  color: white;
+  background: #000;
+  border-color: #000;
+  transform: translateY(-2px);
 }
 
 .contact-form {
