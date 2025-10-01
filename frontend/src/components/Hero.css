@@ -1,0 +1,32 @@
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.4)), 
+              url('https://customer-assets.emergentagent.com/job_1e96361e-4521-43b8-abdc-3e1c6be8436b/artifacts/g2xahgzz_Screenshot_20251001-124219.jpg') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  text-align: center;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: 4.5rem;
+  font-weight: 100;
+  color: white;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+  line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+    letter-spacing: 0.15em;
+  }
+}
