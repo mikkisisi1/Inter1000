@@ -23,10 +23,10 @@ const Header = ({ language, toggleLanguage }) => {
       <div className="header-content">
         <div className="header-left">
           <div className="logo-section">
-            <h1 className="logo">ARNO BURO ARCHITECTURE</h1>
             <div className="mike-photo">
               <img src={mikeArnoImage} alt="Mike Arno" />
             </div>
+            <h1 className="logo">ARNO BURO ARCHITECTURE</h1>
           </div>
         </div>
         
