@@ -59,11 +59,11 @@ const Contacts = ({ language }) => {
         <div className="contact-info">
           <div className="contact-item">
             <strong>Email:</strong>
-            <a href="mailto:lepigeon.bali@gmail.com">lepigeon.bali@gmail.com</a>
+            <a href="mailto:lepigeon.bali@gmail.com" className="contact-link">lepigeon.bali@gmail.com</a>
           </div>
           <div className="contact-item">
             <strong>{content[language].whatsapp}:</strong>
-            <a href="https://wa.me/6282145499038">+6282145499038</a>
+            <a href="https://wa.me/6282145499038" target="_blank" rel="noopener noreferrer" className="contact-link">+6282145499038</a>
           </div>
         </div>
 
